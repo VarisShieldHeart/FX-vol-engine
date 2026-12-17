@@ -1,5 +1,13 @@
 # Python cache
 __pycache__/
+*.py[cod]
 
-#Virtual env
+# Virtual env & secrets
+.venv/
+venv/
 .env
+
+# Raw & local data (anchored to repo root so src/fx_vol_engine/data/ is NOT ignored)
+/data/
+*.csv
+*.db
