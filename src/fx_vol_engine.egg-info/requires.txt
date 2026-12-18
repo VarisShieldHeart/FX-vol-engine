@@ -1,0 +1,8 @@
+pandas
+numpy
+mssql-python
+python-dotenv
+
+[dev]
+pytest
+ruff

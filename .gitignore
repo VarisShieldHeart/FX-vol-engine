@@ -7,7 +7,7 @@ __pycache__/
 venv/
 .env
 
-# Raw & local data (anchored to repo root so src/fx_vol_engine/data/ is NOT ignored)
+# Raw & local data
 /data/
 *.csv
 *.db
