@@ -11,3 +11,4 @@ venv/
 /data/
 *.csv
 *.db
+*.egg-info/

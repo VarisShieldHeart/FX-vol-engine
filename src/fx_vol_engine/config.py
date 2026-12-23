@@ -1,7 +1,12 @@
 import os
+from pathlib import Path
+
 from dotenv import load_dotenv
 
-load_dotenv()
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+RAW_DATA_DIR = PROJECT_ROOT / "data" / "raw"
+
+load_dotenv(PROJECT_ROOT / ".env")
 
 
 def get_db_conn_str(test: bool = False) -> str:
